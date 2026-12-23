@@ -1,0 +1,12 @@
+.env
+.env.*
+.dev.vars*
+*.log
+cloudflared*
+.wrangler/
+node_modules/
+.DS_Store
+*.pem
+*.key
+*.pdf
+*.docx

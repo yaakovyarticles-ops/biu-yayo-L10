@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>הצצה למחשב שלי | Yayo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;font:18px/1.55 Arial,sans-serif;background:#193d31;color:#fdf6e6;text-align:center}
+main{width:min(92%,610px);padding:32px 20px}b{color:#f9cd76;letter-spacing:.14em;font: bold 16px monospace}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:24px 0 12px;letter-spacing:-.04em}
+p{margin:0 auto;max-width:395px}time{font:clamp(44px,12vw,82px) monospace;display:block;color:#ffcd75;margin:30px auto 0;padding:20px 0;border-block:1px dashed #fdf6e68a}
+small{display:block;margin-top:14px}
+</style>
+<main>
+<b lang="en" dir="ltr">YAYO / LOCAL · L10</b>
+<h1>עכשיו אתם בתוך המחשב שלי</h1>
+<p>הדף הזה מוגש מהמחשב שלי דרך מנהרה זמנית של Cloudflare. כשהמנהרה תיסגר, הכתובת הציבורית תפסיק להוביל לכאן.</p>
+<time dir="ltr" id="clock"></time>
+<small>השעה בישראל לפי שעון הדפדפן</small>
+</main>
+<script>
+const clock = document.getElementById('clock');
+const fmt = new Intl.DateTimeFormat('he-IL', { timeZone:'Asia/Jerusalem',timeStyle:'medium',hourCycle:'h23' });
+function tick() { clock.textContent = fmt.format(new Date()); }
+tick();
+setInterval(tick, 1000);
+</script>
+</html>
