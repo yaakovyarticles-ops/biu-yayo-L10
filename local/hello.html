@@ -17,8 +17,10 @@ small{display:block;margin-top:14px}
 <p>הדף הזה מוגש מהמחשב שלי דרך מנהרה זמנית של Cloudflare. כשהמנהרה תיסגר, הכתובת הציבורית תפסיק להוביל לכאן.</p>
 <time dir="ltr" id="clock"></time>
 <small>השעה בישראל לפי שעון הדפדפן</small>
+<small dir="ltr" style="overflow-wrap:anywhere;font:13px monospace" id="address"></small>
 </main>
 <script>
+document.getElementById("address").textContent = location.host;
 const clock = document.getElementById('clock');
 const fmt = new Intl.DateTimeFormat('he-IL', { timeZone:'Asia/Jerusalem',timeStyle:'medium',hourCycle:'h23' });
 function tick() { clock.textContent = fmt.format(new Date()); }
