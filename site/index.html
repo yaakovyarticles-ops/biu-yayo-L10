@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הסוכן שלי | המטבח של יאיו</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#183d32;--paper:#fffaf0;--line:#b4b8a6;--rust:#a5331d}
+body{margin:0;color:var(--ink);background:var(--paper);font:18px/1.5 Arial,sans-serif}
+main{width:min(100% - 40px,940px);margin:auto}
+header,footer,.row,.heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:19px 0;border-bottom:2px solid;font-size:16px}
+header b{font:900 26px Georgia,serif;letter-spacing:-.06em}
+.hero{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;padding:36px 0 30px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(44px,6vw,78px);letter-spacing:-.065em;line-height:1.04;margin:7px 0 18px}
+p{max-width:495px}
+.eyebrow,.index{font-weight:bold;color:var(--rust)}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:18px 0 0;font-size:15px}
+li{border:1px solid var(--line);padding:3px 11px;border-radius:40px}
+svg{width:100%;max-width:335px;justify-self:center;transform:rotate(-5deg)}
+.heading{background:var(--ink);color:var(--paper);padding:11px 20px;border-radius:14px 14px 0 0}
+.heading span{font:14px monospace;color:#f9d485}
+h2{font-size:24px;letter-spacing:-.04em}
+article{border-bottom:1px solid var(--line);padding:17px 20px}
+.row strong{flex:1;font-size:23px;letter-spacing:-.04em}
+.index{font:italic bold 20px Georgia,serif}
+button{font:inherit;font-weight:bold;font-size:16px;cursor:pointer;color:var(--ink);background:#ffda88;border:1.5px solid;border-radius:36px;padding:8px 18px;min-height:44px}
+button:hover{background:#ffe9b8}
+button:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+button:disabled{opacity:.65;cursor:wait}
+output:not(:empty){display:block;padding:9px 13px;margin-top:11px;background:#e0eddd;border-inline-start:4px solid currentColor;border-radius:5px}
+output[data-tone="warn"]{color:#8f2e18;background:#fce4d5}
+footer{font-size:14px;padding:17px 0 27px;flex-wrap:wrap}
+a{color:inherit;text-underline-offset:4px}
+@media(max-width:640px){
+body{font-size:16px} main{width:calc(100% - 32px)}header{font-size:14px;padding:12px 0}
+header b{font-size:21px}.hero{padding:22px 0;grid-template-columns:1fr 31%}
+.intro{display:contents}h1{font-size:clamp(33px,9.6vw,53px);margin:4px 0 12px}
+svg{grid-column:2;grid-row:1/3}p,ul{grid-column:1/-1}
+ul{font-size:13px;margin-top:12px;gap:5px}li{padding:3px 8px}
+.heading{padding:10px 12px}h2{font-size:20px}article{padding:13px 3px}
+.row{gap:7px}.row strong{font-size:18px}.index{font-size:15px}button{font-size:14px;padding:7px 11px}footer{gap:7px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>יאיו &nbsp; / &nbsp; בינה מלאכותית &nbsp; / &nbsp; בר-אילן</span><b lang="en">Yayo.</b></header>
+<section class="hero">
+  <div class="intro">
+    <div class="eyebrow">הסוכן שלי</div>
+    <h1>מה יש במנה?</h1>
+    <p>אני יאיו, ובקורס בינה מלאכותית אני בונה עוזר למטבח. בעתיד הוא יוכל לקרוא מתכון, לזהות רכיבים ולהציע תחליפים. כאן אפשר לשאול אותו על אגוזים בשלוש מנות.</p>
+    <ul aria-label="שלושה כלים לסוכן העתידי"><li>חיפוש מתכונים</li><li>זיהוי רכיבים</li><li>מציאת תחליפים</li></ul>
+  </div>
+  <svg aria-hidden="true" viewBox="0 0 320 224" fill="none" stroke="#183d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <circle cx="160" cy="112" r="105" fill="#ffda88" stroke="none"/>
+    <ellipse cx="158" cy="189" rx="116" ry="12" stroke="none" fill="#183d32"/>
+    <path d="M118 63C87 32 144 39 119 11M156 50C132 25 183 21 164 4M196 57C174 34 219 32 208 14"/>
+    <path d="M45 119C-2 111 8 151 52 145M265 120C313 110 307 148 260 146" stroke-width="10"/>
+    <path d="M42 107Q58 190 92 190H222Q251 190 270 107Z" fill="#e75330"/>
+    <path d="M36 104Q148 41 275 103L277 112H33Z" fill="#fffaf0"/>
+    <path d="M137 77V67Q137 56 156 56T175 67V77" fill="#183d32"/>
+    <path d="M53 100Q162 85 257 101M81 129Q86 152 104 168" stroke="#183d32"/>
+    <path d="M37 42q1 20 18 20Q38 64 37 82Q35 64 18 62Q35 60 37 42M275 22q0 21 18 21Q276 46 275 64Q272 46 257 43Q273 41 275 22" fill="#183d32"/>
+    <path d="M148 142v5m36-5v5m-29 10q12 12 22 0" stroke-width="6"/>
+  </svg>
+</section>
+<section aria-labelledby="menu">
+<div class="heading"><h2 id="menu">התפריט של יאיו</h2><span lang="en" dir="ltr">MENU / 03</span></div>
+<div id="dishes"></div>
+</section>
+<footer><span>תפריט להדגמה בלבד. אין להסתמך עליו להחלטות בנוגע לאלרגיות.</span><a href="https://yayo-chef-l10.biu-yayo--10.workers.dev/?dish=1" dir="ltr">Worker / JSON ↗</a></footer>
+</main>
+<script>
+const WORKER_URL = 'https://yayo-chef-l10.biu-yayo--10.workers.dev/';
+const dishes = ['פסטה פסטו', 'מרק עגבניות', 'טארט שוקולד'];
+dishes.forEach((name, i) => {
+  const id = i + 1;
+  const card = document.createElement('article');
+  card.innerHTML = '<div class="row"><span class="index">0'+id+'</span><strong>'+name+'</strong>'+
+    '<button type="button">יש בזה אגוזים?</button></div><output aria-live="polite"></output>';
+  const button = card.querySelector('button');
+  const result = card.querySelector('output');
+  button.setAttribute('aria-label','יש בזה אגוזים? ' + name);
+  button.onclick = async () => {
+    button.disabled = true;
+    result.dataset.tone = '';
+    result.textContent = 'בודק את המתכון...';
+    try {
+      const response = await fetch(WORKER_URL + '?dish=' + id, { signal: AbortSignal.timeout(8000) });
+      if (!response.ok) throw Error('HTTP ' + response.status);
+      const data = await response.json();
+      if (data.dish !== name || typeof data.nuts !== 'boolean' || !data.answer) throw Error('Invalid response');
+      result.dataset.tone = data.nuts ? 'warn' : 'ok';
+      result.textContent = data.answer;
+    } catch {
+      result.dataset.tone = 'warn';
+      result.textContent = 'אין תשובה מהמטבח כרגע. נסו שוב בעוד רגע.';
+    } finally { button.disabled = false; }
+  };
+  document.getElementById('dishes').append(card);
+});
+</script>
+</body>
+</html>
